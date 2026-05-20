@@ -1,6 +1,3 @@
-# kelp-climate-dynamics
-Computational analysis of SST, dissolved oxygen, upwelling, and kelp canopy dynamics in the Southern California Channel Islands (1990–2024).
-
 # Oceanographic Drivers of Kelp Canopy Variability
 Computational and statistical analysis of how sea surface temperature (SST),
 coastal upwelling, and dissolved oxygen influence kelp canopy dynamics in the
